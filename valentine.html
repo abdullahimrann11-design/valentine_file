@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Be My Valentine? 😳</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  overflow:hidden;
+  background: linear-gradient(135deg,#ffe6f0,#ffb6c1);
+  position:relative;
+}
+h1 {
+  font-size:2.5rem;
+  color:white;
+  margin-bottom:30px;
+}
+button {
+  font-size:2rem;
+  padding:20px 40px;
+  border:none;
+  border-radius:50px;
+  margin:20px;
+  cursor:pointer;
+  transition: transform 0.3s;
+}
+button:hover { transform:scale(1.1);}
+.yes { background:#00ffae; color:black;}
+.no { background:#ff2e63; color:white;}
+
+/* popping yes signs */
+.yes-pop {
+  position:absolute;
+  font-size:50px;
+  font-weight:bold;
+  animation:popAnim 1
